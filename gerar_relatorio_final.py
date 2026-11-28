@@ -104,8 +104,10 @@ def referencias(doc):
             ("Escuta na via, Guarulhos, 28 nov. 2026", True, False),
             (
                 ". Dezoito fichas (dez respostas e oito recusas), dez fotografias e quatro "
-                "vídeos. Arquivo query-hunters-fichas-20261128-1355.json e mídias na pasta "
-                "pesquisa_campo do projeto.",
+                "vídeos, coletados no aplicativo Query Hunters — escuta na via. "
+                "Disponível em: https://query-hunters-escuta-na-via.ai.studio/. "
+                "Acesso em: 28 nov. 2026. Arquivo query-hunters-fichas-20261128-1355.json "
+                "e mídias na pasta pesquisa_campo do projeto.",
                 False,
                 False,
             ),
@@ -265,7 +267,7 @@ def preencher(doc):
         "O que foi feito nesse dia é a escuta prevista no relatório parcial: abordagem na calçada, "
         "sem nome, com a recusa também registrada, em cinco logradouros urbanos de maior volume. "
         "Saíram 18 fichas, 10 respostas, 10 fotografias e 4 vídeos curtos. A seção 6.2 descreve "
-        "o roteiro, as respostas e o alcance dessa amostra. O modelo continua usando o dado "
+        "o aplicativo usado na coleta, as respostas e o alcance dessa amostra. O modelo continua usando o dado "
         "público do Infosiga e a lista de logradouros que ele ordena.",
     )
 
@@ -860,17 +862,18 @@ def preencher(doc):
     titulo_sub(doc, "6.2 Relatório de Carga Extensionista e Impacto na Sociedade")
     g.paragrafo(
         doc,
-        "A escuta foi feita no sábado 28/11/2026, de carro, na calçada, com o roteiro de dez "
-        "paradas preparado para esse dia. A abordagem lida para a pessoa foi a do formulário: "
-        "alunos da Faculdade Impacta, cinco perguntas, cerca de dois minutos, sem nome, com "
-        "liberdade de parar. Só entrou resposta de adulto. Aceite e recusa foram gravados no "
-        "aplicativo da equipe. Em cada parada o roteiro pedia um pedestre e um motorista, duas "
+        "A escuta foi feita no sábado 28/11/2026, de carro, na calçada. As fichas foram gravadas "
+        "no aplicativo Query Hunters — escuta na via, com os dez logradouros do recorte urbano. "
+        "A abordagem lida para a pessoa foi: alunos da Faculdade Impacta, cinco perguntas, "
+        "cerca de dois minutos, sem nome, com liberdade de parar. Só entrou resposta de adulto. "
+        "Aceite e recusa ficaram registrados no aplicativo. Em cada parada a orientação era um "
+        "pedestre e um motorista, duas "
         "fotos da calçada e um vídeo de 20 a 30 segundos, sem rosto reconhecível e sem placa. "
         "Se duas pessoas seguidas recusassem, a orientação era seguir para a parada seguinte.",
     )
     g.paragrafo(
         doc,
-        "O grupo percorreu cinco dos dez logradouros do roteiro, entre 8h22 e 12h14. A primeira "
+        "O grupo percorreu cinco dos dez logradouros previstos, entre 8h22 e 12h14. A primeira "
         "parada foi a Estrada Presidente Juscelino Kubitschek de Oliveira, no ponto de ônibus do "
         "Shopping Bonsucesso e numa travessa na altura do número 945. Em seguida, a Avenida Papa "
         "João Paulo I, nos números 2751 e 2826. Depois, a Avenida Monteiro Lobato, na altura do "
@@ -1098,7 +1101,7 @@ def preencher(doc):
         "sustenta do que dez pessoas na calçada conseguem responder. A lista e a conta continuam "
         "sendo a contribuição reproduzível. A escuta de 28/11/2026 acrescenta que, nas cinco vias "
         "visitadas, quem aceitou falar não chamou o trecho de seguro e, em nove de dez casos, já "
-        "tinha visto um sinistro ali. Quatro logradouros do roteiro ficaram sem ficha, e não houve "
+        "tinha visto um sinistro ali. Quatro logradouros previstos ficaram sem ficha, e não houve "
         "visita a uma organização.",
     )
 
