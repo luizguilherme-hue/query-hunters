@@ -1,0 +1,123 @@
+MODELAGEM — VIAS URBANAS DE GUARULHOS
+Registros estaduais nos arquivos: 515202
+Recorte urbano de Guarulhos: 10631
+Id repetido no recorte: 0
+Logradouros no recorte: 1948
+Sem coordenada valida: 2973 (28.0%)
+Celulas de 500 m: 605
+Prefixos de logradouro completados: 12
+  prefixo AVENIDA BOM JESUS -> AVENIDA BOM JESUS DA LAPA
+  prefixo AVENIDA MONTEIRO -> AVENIDA MONTEIRO LOBATO
+  prefixo AVENIDA PAPA JOAO PAULO -> AVENIDA PAPA JOAO PAULO I
+  prefixo AVENIDA SAO BENTO -> AVENIDA SAO BENTO DO TRAIRI
+  prefixo ESTRADA BONSUCESSO -> ESTRADA BONSUCESSO ITAQUAQUECETUBA
+  prefixo RODOVIA PRESIDENTE DUTRA -> RODOVIA PRESIDENTE DUTRA PISTA LATERAL
+  prefixo RUA ANTONIO CARLOS -> RUA ANTONIO CARLOS DE SOUZA
+  prefixo RUA JAIME DOS SANTOS AUGUSTO -> RUA JAIME DOS SANTOS AUGUSTO FILHO
+  prefixo RUA JOAO BATISTA -> RUA JOAO BATISTA CARNEIRO
+  prefixo RUA MARIA ANTONIETA -> RUA MARIA ANTONIETA DE CAMPOS ARRUDA
+  prefixo RUA SAO DOMINGOS -> RUA SAO DOMINGOS DO PRATA
+  prefixo RUA SAO FRANCISCO -> RUA SAO FRANCISCO CONDE
+
+Ano 2024.0: 3982 ocorrencias urbanas
+Ano 2025.0: 3964 ocorrencias urbanas
+Ano 2026.0: 2682 ocorrencias urbanas
+Top 10 por ano (taxa mensal):
+  2024: ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA (140), AVENIDA PAPA JOAO PAULO I (112), AVENIDA DOUTOR TIMOTEO PENTEADO (110), AYRTON SENNA (107), AVENIDA TIRADENTES (89), AVENIDA OTAVIO BRAGA DE MESQUITA (86), AVENIDA BRIGADEIRO FARIA LIMA (83), AVENIDA GUARULHOS (76), ESTRADA GUARULHOS-NAZARE (75), RUA JAMIL JOAO ZARIF (73)
+  2025: PRESIDENTE DUTRA (248), ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA (129), AVENIDA PAPA JOAO PAULO I (105), RUA JAMIL JOAO ZARIF (103), AVENIDA DOUTOR TIMOTEO PENTEADO (79), FERNAO DIAS (76), AVENIDA BRIGADEIRO FARIA LIMA (75), AVENIDA OTAVIO BRAGA DE MESQUITA (75), AVENIDA TIRADENTES (74), AYRTON SENNA (71)
+  2026: ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA (90), AVENIDA PAPA JOAO PAULO I (86), PRESIDENTE DUTRA (63), AVENIDA MONTEIRO LOBATO (61), AVENIDA DOUTOR TIMOTEO PENTEADO (60), RUA JAMIL JOAO ZARIF (52), AVENIDA BRIGADEIRO FARIA LIMA (50), AVENIDA TIRADENTES (46), AVENIDA OTAVIO BRAGA DE MESQUITA (46), AVENIDA GUARULHOS (45)
+
+Treino: atributos 2024 (1654 logradouros); alvo 2025.
+Limiar de treino (taxa mensal): 1.000 ocorrencias/mes
+Positivos no treino: 45 (2.7%)
+Teste: atributos 2025 (1486 logradouros); alvo jan-set 2026.
+Limiar de teste (taxa mensal): 1.000 ocorrencias/mes
+Positivos no teste: 49 (3.3%)
+
+Árvore de decisão: melhor CV F1=0.516 params={'max_depth': 6, 'min_samples_leaf': 5}
+Regressão logística: melhor CV F1=0.539 params={'modelo__C': 10.0}
+Random forest: melhor CV F1=0.643 params={'max_depth': 8, 'min_samples_leaf': 3}
+
+Modelo | F1 treino | F1 teste | Acuracia | Precisao | Recall | AUC | Params
+Baseline majoritária | 0.000 | 0.000 | 0.967 | 0.000 | 0.000 | 0.500 | sempre classe 0
+Baseline de persistência | 0.723 | 0.809 | 0.988 | 0.844 | 0.776 | 0.996 | taxa mensal da janela de atributos >= limiar (1.000 no teste)
+Árvore de decisão | 0.689 | 0.661 | 0.974 | 0.587 | 0.755 | 0.840 | {'max_depth': 6, 'min_samples_leaf': 5}
+Regressão logística | 0.580 | 0.348 | 0.879 | 0.211 | 0.980 | 0.983 | {'modelo__C': 10.0}
+Random forest | 0.726 | 0.714 | 0.978 | 0.635 | 0.816 | 0.981 | {'max_depth': 8, 'min_samples_leaf': 3}
+
+Campeao pelo F1 da classe alta no teste: Baseline de persistência
+Matriz [[VN, FP], [FN, VP]]: [[1430, 7], [11, 38]]
+Falsos negativos (observado alto em 2026, previsto nao):
+  RUA LANDRI SALES | 2025 0.58/mes | 2026 1.78/mes
+  AVENIDA JULIA GAIOLI | 2025 0.83/mes | 2026 1.67/mes
+  RUA NOSSA SENHORA MAE DOS HOMENS | 2025 0.75/mes | 2026 1.67/mes
+  RUA DONA TECLA | 2025 0.92/mes | 2026 1.44/mes
+  AVENIDA PRESIDENTE TANCREDO DE ALMEIDA NEVES | 2025 0.67/mes | 2026 1.11/mes
+  AVENIDA JOSE MIGUEL ACKEL | 2025 0.92/mes | 2026 1.11/mes
+  ESTRADA DO SABOO | 2025 0.92/mes | 2026 1.11/mes
+  RUA IPACAETA | 2025 0.50/mes | 2026 1.11/mes
+  ALAMEDA DOS LIRIOS | 2025 0.58/mes | 2026 1.00/mes
+  AVENIDA FLORIANOPOLIS | 2025 0.67/mes | 2026 1.00/mes
+  ESTRADA DO CAPAO BONITO | 2025 0.58/mes | 2026 1.00/mes
+Falsos positivos (previsto alto, observado nao em 2026):
+  ESTRADA ELENCO | 2025 1.92/mes | 2026 0.67/mes
+  AVENIDA JUREMA | 2025 1.42/mes | 2026 0.67/mes
+  AVENIDA SUPLICY | 2025 1.17/mes | 2026 0.78/mes
+  AVENIDA DOUTOR ARTHUR MARCONDES DE SIQUEIRA | 2025 1.08/mes | 2026 0.44/mes
+  AVENIDA RIO DE JANEIRO | 2025 1.00/mes | 2026 0.56/mes
+  ESTRADA PIMENTAS SAO MIGUEL | 2025 1.00/mes | 2026 0.67/mes
+  PRES DUTRA | 2025 1.00/mes | 2026 0.00/mes
+Importancia/coeficiente absoluto — Árvore de decisão:
+  taxa_mensal: 0.8525
+  cobertura_meses: 0.0583
+  prop_pico: 0.0309
+  prop_noite: 0.0262
+  prop_fatal: 0.0203
+  prop_atropelamento: 0.0118
+  prop_notificacao: 0.0000
+  prop_grave: 0.0000
+  prop_moto: 0.0000
+  prop_bicicleta: 0.0000
+  prop_pedestre: 0.0000
+  prop_auto: 0.0000
+  prop_fim_semana: 0.0000
+  prop_vitima: 0.0000
+  prop_onibus: 0.0000
+  prop_colisao: 0.0000
+  prop_coord: 0.0000
+Importancia/coeficiente absoluto — Regressão logística:
+  taxa_mensal: 4.2598
+  prop_coord: 2.0866
+  prop_vitima: 1.1241
+  prop_onibus: 1.1130
+  cobertura_meses: 1.1034
+  prop_grave: 0.9693
+  prop_atropelamento: 0.9492
+  prop_notificacao: 0.6967
+  prop_auto: 0.6249
+  prop_pedestre: 0.5055
+  prop_noite: 0.5042
+  prop_pico: 0.3871
+  prop_bicicleta: 0.2989
+  prop_fatal: 0.2924
+  prop_moto: 0.2575
+  prop_fim_semana: 0.2442
+  prop_colisao: 0.0893
+Importancia/coeficiente absoluto — Random forest:
+  taxa_mensal: 0.3114
+  cobertura_meses: 0.2457
+  prop_atropelamento: 0.0669
+  prop_noite: 0.0639
+  prop_moto: 0.0552
+  prop_grave: 0.0509
+  prop_auto: 0.0382
+  prop_pico: 0.0308
+  prop_pedestre: 0.0303
+  prop_colisao: 0.0241
+  prop_onibus: 0.0196
+  prop_fatal: 0.0181
+  prop_vitima: 0.0158
+  prop_notificacao: 0.0135
+  prop_fim_semana: 0.0109
+  prop_coord: 0.0033
+  prop_bicicleta: 0.0016

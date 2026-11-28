@@ -1,0 +1,64 @@
+PREPARACAO DOS DADOS — VIAS URBANAS DE GUARULHOS
+Fonte: sinistros_08-2026.csv (Infosiga-SP, agosto/2026)
+
+Registros no arquivo completo: 15094
+Registros no escopo (Guarulhos + vias urbanas): 313
+Logradouros distintos depois da padronizacao: 169
+Sem coordenada utilizavel: 28
+Com coordenada dentro do municipio: 285
+Dia da semana confere com a data: 313 de 313
+
+Severidade (maior nivel informado no registro):
+  LEVE: 147
+  NAO INFORMADA: 126
+  GRAVE: 15
+  FATAL: 13
+  ILESO: 12
+
+Tipo de registro:
+  SINISTRO NAO FATAL: 172
+  NOTIFICACAO: 128
+  SINISTRO FATAL: 13
+
+Tipo primario do sinistro:
+  COLISAO: 120
+  NAO DISPONIVEL: 88
+  ATROPELAMENTO: 47
+  OUTROS: 43
+  CHOQUE: 15
+
+Logradouros ajustados por dicionario:
+    4  AVENIDA PRESIDENTE HUMBERTO DE ALENCAR CASTELO BRA  ->  AVENIDA PRESIDENTE HUMBERTO DE ALENCAR CASTELO BRANCO
+    1  AVENIDA SARGENTO DA AERONAUTICA JAIME REGALO PEREI  ->  AVENIDA SARGENTO DA AERONAUTICA JAIME REGALO PEREIRA
+    7  ESTRADA PRESIDENTE JUSCELINO KUBITSCHECK DE OLIVEI  ->  ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA
+    3  ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIR  ->  ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA
+    1  ESTRADA JUSCELINO KUBITSCHECK DE OLIVEIRA  ->  ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA
+    4  ESTRADA GUARULHOSNAZARE  ->  ESTRADA GUARULHOS-NAZARE
+
+Logradouros completados porque o nome curto era prefixo de um unico nome longo:
+    2  AVENIDA MONTEIRO  ->  AVENIDA MONTEIRO LOBATO
+    1  AVENIDA PAPA JOAO PAULO  ->  AVENIDA PAPA JOAO PAULO I
+
+Decisoes registradas:
+- Latitude e longitude usam virgula decimal na base; foram convertidas para ponto.
+- Quantidade em branco foi tratada como zero. O Infosiga preenche apenas contagens positivas.
+- Severidade NAO INFORMADA significa que nenhuma classe de gravidade veio preenchida.
+  Isso concentra as notificacoes, que em geral nao trazem vitimas classificadas.
+- Registros sem latitude/longitude foram mantidos e marcados com coord_valida = 0.
+- tipo_local vazio foi unificado com NAO DISPONIVEL.
+- A celula de 500 m so existe quando a coordenada e valida.
+- Um unico mes nao representa o ano. A modelagem preditiva ainda depende de serie historica maior.
+
+Logradouros com mais ocorrencias:
+   14  AVENIDA MONTEIRO LOBATO  | vitimas 11  | pedestres 3  | motos 8
+   11  AVENIDA PAPA JOAO PAULO I  | vitimas 11  | pedestres 0  | motos 8
+   11  ESTRADA PRESIDENTE JUSCELINO KUBITSCHEK DE OLIVEIRA  | vitimas 8  | pedestres 0  | motos 4
+   10  AVENIDA DOUTOR TIMOTEO PENTEADO  | vitimas 10  | pedestres 3  | motos 8
+    9  RUA JAMIL JOAO ZARIF  | vitimas 8  | pedestres 0  | motos 4
+    8  AVENIDA TIRADENTES  | vitimas 4  | pedestres 0  | motos 3
+    7  AVENIDA JOSE BRUMATTI  | vitimas 6  | pedestres 4  | motos 4
+    6  AVENIDA BRIGADEIRO FARIA LIMA  | vitimas 9  | pedestres 2  | motos 4
+    6  AVENIDA EMILIO RIBAS  | vitimas 5  | pedestres 0  | motos 5
+    6  AVENIDA GUARULHOS  | vitimas 4  | pedestres 0  | motos 1
+    6  ESTRADA AGUA CHATA  | vitimas 4  | pedestres 0  | motos 4
+    6  ESTRADA DO SACRAMENTO  | vitimas 4  | pedestres 2  | motos 3

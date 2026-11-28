@@ -1,0 +1,13 @@
+fim
+GEOREFERENCIAMENTO — VIAS URBANAS DE GUARULHOS
+Registros estaduais lidos: 515202
+Registros urbanos: 10631
+Sem coordenada original utilizavel: 2973
+Origem original: 7658
+Origem mesma_via: 2555
+Origem api: 261
+Ainda ausente: 157
+Vias consultadas na API: 361
+Vias com ponto aceito: 224
+Vias sem ponto aceito: 137
+Celulas de 500 m com a coordenada original: 605

@@ -1,0 +1,298 @@
+{
+  "app": "Query Hunters — escuta na via",
+  "municipio": "Guarulhos",
+  "exportadoEm": "2026-11-28T16:55:39.825Z",
+  "totalFichas": 18,
+  "fichas": [
+    {
+      "id": "QH-20261128-082229-852F48",
+      "logradouro": "Estrada Presidente Juscelino Kubitschek de Oliveira",
+      "pontoOuCruzamento": "Shopping Bonsucesso ponto de ônibus",
+      "dataHora": "2026-11-28T08:22",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Todo dia",
+        "pareceSeguro": "Não",
+        "sinistro": "Já vi",
+        "principalProblema": "Falta de sinal, luz ou visibilidade",
+        "oQueAjudariaMais": "Reduzir velocidade ou fiscalizar"
+      },
+      "anexos": {
+        "fotos": [
+          "QH-20261128-082229-852F48_foto-1.jpg",
+          "QH-20261128-082229-852F48_foto-2.jpg"
+        ],
+        "video": "QH-20261128-082229-852F48_video.mp4",
+        "videoDuracaoSeg": 27
+      },
+      "createdAt": "2026-11-28T11:27:47.044Z"
+    },
+    {
+      "id": "QH-20261128-082747-9EAE1C",
+      "logradouro": "Estrada Presidente Juscelino Kubitschek de Oliveira",
+      "pontoOuCruzamento": "shopping Bonsucesso",
+      "dataHora": "2026-11-28T08:27",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Algumas vezes por semana",
+        "pareceSeguro": "Mais ou menos",
+        "sinistro": "Já vi",
+        "principalProblema": "Motos",
+        "oQueAjudariaMais": "Espaço separado para moto ou bicicleta"
+      },
+      "anexos": {
+        "fotos": [],
+        "video": null
+      },
+      "createdAt": "2026-11-28T11:34:07.104Z"
+    },
+    {
+      "id": "QH-20261128-083427-235FDF",
+      "logradouro": "Estrada Presidente Juscelino Kubitschek de Oliveira",
+      "dataHora": "2026-11-28T08:34",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T11:35:05.139Z"
+    },
+    {
+      "id": "QH-20261128-083505-5D8D62",
+      "logradouro": "Estrada Presidente Juscelino Kubitschek de Oliveira",
+      "pontoOuCruzamento": "945 travessa",
+      "dataHora": "2026-11-28T08:35",
+      "quemResponde": "Motorista",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Todo dia",
+        "pareceSeguro": "Não",
+        "sinistro": "Já vi",
+        "principalProblema": "Falta de sinal, luz ou visibilidade",
+        "oQueAjudariaMais": "Faixa ou semáforo"
+      },
+      "anexos": {
+        "fotos": [
+          "QH-20261128-083505-5D8D62_foto-1.jpg",
+          "QH-20261128-083505-5D8D62_foto-2.jpg"
+        ],
+        "video": null
+      },
+      "createdAt": "2026-11-28T11:42:52.073Z"
+    },
+    {
+      "id": "QH-20261128-101612-98331E",
+      "logradouro": "Avenida Papa João Paulo I",
+      "pontoOuCruzamento": "2751",
+      "dataHora": "2026-11-28T10:16",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Todo dia",
+        "pareceSeguro": "Não",
+        "sinistro": "Já vi",
+        "principalProblema": "Velocidade",
+        "oQueAjudariaMais": "Reduzir velocidade ou fiscalizar"
+      },
+      "anexos": {
+        "fotos": [
+          "QH-20261128-101612-98331E_foto-1.jpg",
+          "QH-20261128-101612-98331E_foto-2.jpg"
+        ],
+        "video": "QH-20261128-101612-98331E_video.mp4",
+        "videoDuracaoSeg": 26
+      },
+      "createdAt": "2026-11-28T13:21:11.284Z"
+    },
+    {
+      "id": "QH-20261128-102111-9F457A",
+      "logradouro": "Avenida Papa João Paulo I",
+      "pontoOuCruzamento": "Altura 2826",
+      "dataHora": "2026-11-28T10:21",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Algumas vezes por semana",
+        "pareceSeguro": "Não",
+        "sinistro": "Já vi",
+        "principalProblema": "Falta de sinal, luz ou visibilidade",
+        "oQueAjudariaMais": "Outro",
+        "oQueAjudariaMaisOutro": "Organização"
+      },
+      "anexos": {
+        "fotos": [
+          "QH-20261128-102111-9F457A_foto-1.jpg",
+          "QH-20261128-102111-9F457A_foto-2.jpg"
+        ],
+        "video": null
+      },
+      "createdAt": "2026-11-28T13:24:41.343Z"
+    },
+    {
+      "id": "QH-20261128-102441-23BC4A",
+      "logradouro": "Avenida Papa João Paulo I",
+      "pontoOuCruzamento": "",
+      "dataHora": "2026-11-28T10:24",
+      "quemResponde": "Motorista",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Todo dia",
+        "pareceSeguro": "Não",
+        "sinistro": "Já vi",
+        "principalProblema": "Falta de sinal, luz ou visibilidade",
+        "oQueAjudariaMais": "Faixa ou semáforo"
+      },
+      "anexos": {
+        "fotos": [],
+        "video": null
+      },
+      "createdAt": "2026-11-28T13:28:54.249Z"
+    },
+    {
+      "id": "QH-20261128-102854-5F0BD7",
+      "logradouro": "Avenida Papa João Paulo I",
+      "dataHora": "2026-11-28T10:30",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T13:30:42.395Z"
+    },
+    {
+      "id": "QH-20261128-105720-35483A",
+      "logradouro": "Avenida Monteiro Lobato",
+      "pontoOuCruzamento": "Altura 734",
+      "dataHora": "2026-11-28T10:58",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Algumas vezes por semana",
+        "pareceSeguro": "Mais ou menos",
+        "sinistro": "Não",
+        "principalProblema": "Falta de faixa ou travessia",
+        "oQueAjudariaMais": "Faixa ou semáforo"
+      },
+      "anexos": {
+        "fotos": [
+          "QH-20261128-105720-35483A_foto-1.jpg",
+          "QH-20261128-105720-35483A_foto-2.jpg"
+        ],
+        "video": "QH-20261128-105720-35483A_video.mp4",
+        "videoDuracaoSeg": 20
+      },
+      "createdAt": "2026-11-28T14:01:03.367Z"
+    },
+    {
+      "id": "QH-20261128-110103-32E41B",
+      "logradouro": "Avenida Monteiro Lobato",
+      "pontoOuCruzamento": "",
+      "dataHora": "2026-11-28T11:01",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Algumas vezes por semana",
+        "pareceSeguro": "Mais ou menos",
+        "sinistro": "Já vi",
+        "principalProblema": "Falta de faixa ou travessia",
+        "oQueAjudariaMais": "Faixa ou semáforo"
+      },
+      "anexos": {
+        "fotos": [],
+        "video": null
+      },
+      "createdAt": "2026-11-28T14:02:52.710Z"
+    },
+    {
+      "id": "QH-20261128-110252-DBED37",
+      "logradouro": "Avenida Monteiro Lobato",
+      "dataHora": "2026-11-28T11:06",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T14:06:55.341Z"
+    },
+    {
+      "id": "QH-20261128-110820-99E8D7",
+      "logradouro": "Avenida Monteiro Lobato",
+      "dataHora": "2026-11-28T11:08",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T14:08:50.222Z"
+    },
+    {
+      "id": "QH-20261128-113317-B3CE20",
+      "logradouro": "Avenida Tiradentes",
+      "dataHora": "2026-11-28T11:33",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T14:34:51.009Z"
+    },
+    {
+      "id": "QH-20261128-113516-AA44E1",
+      "logradouro": "Avenida Tiradentes",
+      "dataHora": "2026-11-28T11:35",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T14:36:48.084Z"
+    },
+    {
+      "id": "QH-20261128-113953-EDADAF",
+      "logradouro": "Avenida Tiradentes",
+      "pontoOuCruzamento": "Altura 1558",
+      "dataHora": "2026-11-28T11:39",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Todo dia",
+        "pareceSeguro": "Mais ou menos",
+        "sinistro": "Já vi",
+        "principalProblema": "Falta de faixa ou travessia",
+        "oQueAjudariaMais": "Espaço separado para moto ou bicicleta"
+      },
+      "anexos": {
+        "fotos": [],
+        "video": null
+      },
+      "createdAt": "2026-11-28T14:41:32.371Z"
+    },
+    {
+      "id": "QH-20261128-120311-4C3751",
+      "logradouro": "Avenida Doutor Timóteo Penteado",
+      "pontoOuCruzamento": "2259",
+      "dataHora": "2026-11-28T12:03",
+      "quemResponde": "Pedestre",
+      "maiorDe18": "Sim",
+      "consentimento": "Aceitou",
+      "respostas": {
+        "frequencia": "Todo dia",
+        "pareceSeguro": "Mais ou menos",
+        "sinistro": "Já vi",
+        "principalProblema": "Outro",
+        "principalProblemaOutro": "Imprudência motorista",
+        "oQueAjudariaMais": "Reduzir velocidade ou fiscalizar"
+      },
+      "anexos": {
+        "fotos": [
+          "QH-20261128-120311-4C3751_foto-1.jpg",
+          "QH-20261128-120311-4C3751_foto-2.jpg"
+        ],
+        "video": "QH-20261128-120311-4C3751_video.mp4",
+        "videoDuracaoSeg": 28
+      },
+      "createdAt": "2026-11-28T15:06:59.883Z"
+    },
+    {
+      "id": "QH-20261128-120659-5D6659",
+      "logradouro": "Avenida Doutor Timóteo Penteado",
+      "dataHora": "2026-11-28T12:07",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T15:08:03.568Z"
+    },
+    {
+      "id": "QH-20261128-121423-AF9178",
+      "logradouro": "Avenida Doutor Timóteo Penteado",
+      "dataHora": "2026-11-28T12:14",
+      "consentimento": "Recusou",
+      "createdAt": "2026-11-28T15:14:41.418Z"
+    }
+  ]
+}
