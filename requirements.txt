@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+matplotlib
+python-docx
+folium
+streamlit
+streamlit-folium
+rapidfuzz
+openpyxl
